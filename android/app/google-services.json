@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214948767933",
+    "project_id": "dearphonics-79e40",
+    "storage_bucket": "dearphonics-79e40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214948767933:android:fc39af229497293c662fd4",
+        "android_client_info": {
+          "package_name": "com.example.dearphonics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQOdihy6NA1tsYOnj7-Yt-arRogWTH-c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
